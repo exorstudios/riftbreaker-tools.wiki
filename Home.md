@@ -11,7 +11,7 @@ Facebook: https://www.facebook.com/exorstudios/
 Steam: https://store.steampowered.com/publisher/ExorStudios   
 Twitch: https://www.twitch.tv/exorstudios  
 Twitter: https://twitter.com/EXORStudios  
-Youtube: https://www.youtube.com/c/EXORStudios 
+Youtube: https://www.youtube.com/c/EXORStudios   
 Discord: https://www.discord.gg/exorstudios 
 
 ## The Riftbreaker
