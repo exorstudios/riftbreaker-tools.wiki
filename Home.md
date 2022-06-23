@@ -1,4 +1,3 @@
-# - Home -
 Welcome to the riftbreaker-tools wiki!
 
 <br/>
