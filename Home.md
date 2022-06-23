@@ -1,6 +1,7 @@
 # - Home -
 Welcome to the riftbreaker-tools wiki!
 
+<br/>
 
 ## The purpose of this git
 
@@ -10,6 +11,8 @@ Welcome to the riftbreaker-tools wiki!
 This git is **_NOT_** intended to report bugs regarding The Riftbreaker itself.
 
 For help or discussions, visit the channel `#rb-modding` on the official Exor Studios Discord: https://www.discord.gg/exorstudios
+
+<br/>
 
 ***
 # Socials
