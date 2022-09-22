@@ -9,3 +9,7 @@ NA
 
 # Riftbreaker editor tutorial
 NA
+
+# Blender Mesh Exporter tutorial
+## Text 📝 📝 📝
+[Steam] https://store.steampowered.com/news/app/780310/view/5375631932961299786
