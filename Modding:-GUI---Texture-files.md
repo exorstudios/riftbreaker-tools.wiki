@@ -6,7 +6,7 @@ Any currently used material files can be found in " materials\scripts\* ".
 
 You have to create a similar file for any new used textures, but not every texture requires its own file, multiple can be written into a single file.
 
-For information on the textures themselves, check [DDS files](https://github.com/exorstudios/riftbreaker-tools/wiki/Modding%3A-GUI---Texture-files/_edit#dds-files).
+For information on the textures themselves, check [DDS files](https://github.com/exorstudios/riftbreaker-tools/wiki/Modding:-GUI---Texture-files#dds-files).
 </details>
 
 # DDS files
