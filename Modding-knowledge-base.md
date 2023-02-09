@@ -62,6 +62,29 @@ Towers and weapons don't have the EquipmentComponent inside their file, since th
 # GUI / Texture files
 # Mesh files
 # DAT files
+## Modifying original files by creating injection files 
+<details>   
+
+### Information 
+Sometimes you want to modify files which are either very long or are often changed by the developers so you have to re-edit them after every patch to keep up with the game version.
+
+For this case, the developers added an option to create injection files which are automatically added to the original files they belong to.
+
+Example: The file "weapon_stats.dat" is very long. It would be tedious to keep up with updating it every patch. So you create "XYZ_weapon_stats.dat" where you add your new stuff. 
+### Requirements
+The file you create has to have the original file name in its name.
+
+Like in the example, original file name: "weapon_stats.dat", injection file name: "XYZ_weapon_stats.dat" where XYZ can be whatever you want, like the name of the mod you are creating.
+
+Supported paths:
+
+* scripts\blueprint_tables\* (not vegetation_lifecycle.dat)
+* scripts\buildings\*
+* scripts\debug\*
+* scripts\hud\*
+* scripts\units\*
+</details> 
+
 # Audio files
 # Ingame
 # Crashes
