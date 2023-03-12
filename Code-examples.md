@@ -110,3 +110,15 @@ local function WriteIfVerbose( text )
 end
 ```  
 ***
+# Find enemy ground units
+## Function
+```lua
+   local l_player = PlayerService:GetPlayerControlledEnt( 0 )
+   local predicate = {
+	signature = "TeamComponent",  -- only allows xyzComponent, not xyzDesc
+	type="ground_unit",
+	filter = function(entity)
+		return EntityService:IsInTeamRelation(l_player, entity, "hostility")
+	end
+   }
+```
