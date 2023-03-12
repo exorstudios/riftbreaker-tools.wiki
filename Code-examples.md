@@ -67,3 +67,30 @@ function L4L_Load()
 end
 ```  
 ***
+
+# Simple mod version check
+## Requirements
+```lua
+local mod_version = 1
+local l_db = PlayerService:GetOrCreateGlobalDatabase("NameOfDatabase")
+l_db:SetInt("Version", mod_version ) -- on first start
+```
+## Version check
+```lua
+function CheckForVersionUpdate()
+    ConsoleService:Write("> Checking for mod version update")
+
+    if l_db:GetIntOrDefault("Version", 1) < mod_version then
+        ConsoleService:Write(">> New mod version found")
+        ConsoleService:Write(">> Current version: " .. tostring(l_db:GetInt("Version")))
+        ConsoleService:Write(">> New version: " .. tostring(mod_version ))
+        -- do stuff here
+        -- do stuff here
+        ConsoleService:Write(">> Update completed")
+        l_db:SetInt("Version", mod_version )
+    else
+        ConsoleService:Write(">> No new mod version found")
+    end
+
+end
+```
