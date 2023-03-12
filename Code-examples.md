@@ -9,7 +9,8 @@ l_emptyspot.second.x -- returns the spots x coordinates
 l_emptyspot.second.y -- returns the spots y coordinates
 l_emptyspot.second.z -- returns the spots z coordinates
 ```
-  
+***
+
   
   
 
@@ -42,4 +43,27 @@ end
 function timer_based_unit:SpawnUnits()
     -- do stuff
 end
+```  
+***
+
+  
+# Simple Save + Load function
+## Requirements
+```lua
+local l_db = PlayerService:GetOrCreateGlobalDatabase("NameOfDatabase")
 ```
+## Save  
+```lua
+function Save()
+    l_db:SetInt("Kills", variable_kills)
+    l_db:SetInt("CurrentPlayerLevel", variable_currentplayerlevel)
+end
+```  
+## Load  
+```lua
+function L4L_Load()
+    variable_kills = l_db:GetInt("Kills")
+    variable_currentplayerlevel = l_db:GetInt("CurrentPlayerLevel")
+end
+```  
+***
