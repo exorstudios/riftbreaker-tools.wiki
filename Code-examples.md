@@ -94,3 +94,19 @@ function CheckForVersionUpdate()
 
 end
 ```
+
+***
+# Write in the console when debug is enabled
+## Requirements
+```lua
+local debug = false  -- somewhere at the beginning of your script, change between false/true to enable or disable debug
+```  
+## Function
+```lua
+local function WriteIfVerbose( text )
+    if debug == true and text ~= NIL then
+        ConsoleService:Write(text)
+    end
+end
+```  
+***
