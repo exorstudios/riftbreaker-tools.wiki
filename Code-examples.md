@@ -11,8 +11,6 @@ l_emptyspot.second.z -- returns the spots z coordinates
 ```
 ***
 
-  
-  
 
 
 # Timer
@@ -46,7 +44,8 @@ end
 ```  
 ***
 
-  
+ 
+ 
 # Simple Save + Load function
 ## Requirements
 ```lua
@@ -67,6 +66,8 @@ function L4L_Load()
 end
 ```  
 ***
+
+
 
 # Simple mod version check
 ## Requirements
@@ -94,8 +95,10 @@ function CheckForVersionUpdate()
 
 end
 ```
-
 ***
+
+
+
 # Write in the console when debug is enabled
 ## Requirements
 ```lua
@@ -110,6 +113,9 @@ local function WriteIfVerbose( text )
 end
 ```  
 ***
+
+
+
 # Find enemy ground units
 ## Function
 ```lua
@@ -122,3 +128,26 @@ end
 	end
    }
 ```
+***
+
+
+# Show a popup with buttons
+## Functions
+```lua
+function day_cycle_machine:ShowEventPopup()
+
+	GuiService:OpenPopup(self.entity, "gui/popup/popup_template_1button", '<style="header_35">A random event just happened</style>\r\nEvent kind:<style="big_red"> Negative</style>\r\nRiggs just broke a servo reducing his walking speed by 30%')
+	self:RegisterHandler(self.entity, "GuiPopupResultEvent", "OnGuiPopupResultEvent")
+
+end
+
+
+function day_cycle_machine:OnGuiPopupResultEvent( evt )
+
+	if ( evt:GetResult() == "button_ok" ) then
+		ConsoleService:Write("Ok!")
+	end
+	self:UnregisterHandler(evt:GetEntity(), "GuiPopupResultEvent", "OnGuiPopupResultEvent")
+end
+```
+***
