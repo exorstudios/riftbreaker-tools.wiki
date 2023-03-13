@@ -60,7 +60,7 @@ end
 ```  
 ## Load  
 ```lua
-function L4L_Load()
+function Load()
     variable_kills = l_db:GetInt("Kills")
     variable_currentplayerlevel = l_db:GetInt("CurrentPlayerLevel")
 end
