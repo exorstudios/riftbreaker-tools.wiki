@@ -123,35 +123,34 @@ The idea is to have a text above the player head, which refreshes when the playe
 ## Requirements: Entity file
 We have to add the child to the real entity 
 ```lua
-EntityBlueprint
+	EntityBlueprint
         {
-			IdDesc
-			{
-				name "player_kills"
-			}
+	        IdDesc
+		{
+			name "player_kills"
+		}
 			
-            TransformDesc
-            {
-                position
+                TransformDesc
                 {
-                    x "0"
-					y "7"
-					z "0"
-					
-                }
-            }
+                        position
+                        {
+                        x "0"
+			y "7"
+			z "0"
+		        }
+               }
 
-			GuiDesc
-			{
-				def_name                 "gui/template/text_label"
-				use_database_component     "1"
-			}
+	       GuiDesc
+	       {
+	               def_name                 "gui/template/text_label"
+		       use_database_component     "1"
+	       }
 	
-			DatabaseComponent
-			{
-				tooltip_content            	string:"Kills: 0"
-			}
-        }
+	       DatabaseComponent
+	       {
+	       tooltip_content            	string:"Kills: 0"
+	       }
+        }	
 ```
 ## Autoexec: Lua file  
 ```lua
