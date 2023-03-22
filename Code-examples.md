@@ -148,7 +148,7 @@ We have to add the child to the real entity
 	
 	       DatabaseComponent
 	       {
-	               tooltip_content            	string:"Kills: 0"
+	               tooltip_content         	string:"Kills: 0"
 	       }
         }	
 ```
