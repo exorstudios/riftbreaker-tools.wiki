@@ -116,3 +116,57 @@ function day_cycle_machine:OnGuiPopupResultEvent( evt )
 end
 ```
 ***
+# Refreshing Gui Text
+## Information
+Here, we have a child entity attached to the real entity. The child entity is the Gui text we want to configure, the real entity is the player.
+The idea is to have a text above the player head, which refreshes when the player killed an enemy.
+## Requirements: Entity file
+We have to add the child to the real entity 
+```lua
+EntityBlueprint
+        {
+			IdDesc
+			{
+				name "player_kills"
+			}
+			
+            TransformDesc
+            {
+                position
+                {
+                    x "0"
+					y "7"
+					z "0"
+					
+                }
+            }
+
+			GuiDesc
+			{
+				def_name                 "gui/template/text_label"
+				use_database_component     "1"
+			}
+	
+			DatabaseComponent
+			{
+				tooltip_content            	string:"Kills: 0"
+			}
+        }
+```
+## Autoexec: Lua file  
+```lua
+g_kills = 0
+RegisterGlobalEventHandler("EntityKilledEvent", function(evt)
+
+    if (EntityService:IsInTeamRelation(PlayerService:GetPlayerControlledEnt(0), evt:GetEntity(), "hostility")) and (evt:GetOwner() == PlayerService:GetPlayerControlledEnt(0)) then
+
+        local l_c_player_kills = EntityService:GetChildByName( PlayerService:GetPlayerControlledEnt(0), "player_kills" )
+        g_kills = g_kills+1
+
+        local database = EntityService:GetDatabase( l_c_player_kills )
+        database:SetString("tooltip_content", tostring("Kills: " .. g_kills) )
+
+    end
+
+end)
+```  
